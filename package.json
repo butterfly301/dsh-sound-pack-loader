@@ -1,6 +1,6 @@
 {
   "name": "dsh-sound-pack-loader",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "Plays configured notification chimes for completed, failed, and waiting-for-confirmation agent events when the window is in the background.",
   "license": "MIT",
@@ -24,7 +24,7 @@
   },
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.2-rc.5 <0.3.0"
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.4.0-rc.1 <0.5.0-0"
   },
   "exports": {
     ".": "./index.js",
